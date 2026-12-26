@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "modbus",
-    "version": "9.8.0",
+    "version": "9.8.1-perdevice.0",
     "news": {
+      "9.8.1-perdevice.0": {
+        "en": "Test release of a fork: serial devices with different baud rate, parity, data bits or stop bits on one RS485 bus",
+        "de": "Testversion eines Forks: serielle Geräte mit unterschiedlicher Baudrate, Parität, Daten- oder Stoppbits an einem RS485-Bus"
+      },
       "9.8.0": {
         "en": "The selected tab in the settings is visible again with the modern light theme of admin\nA device that does not answer is shown (@iobroker/modbus issue #45): any answer counts, also an exception, but not a timeout or the exceptions 0x0A/0x0B of a gateway whose device is off. With multiple device IDs every device gets the state `info.devices.<id>.connected`. `info.connection` is `false` only if no device answered in the poll cycle, also for a single device behind a gateway that is off. One warning when a device stops answering, one info when it answers again\nRTU (serial and RTU over TCP): an exception of the device (e.g. \"Illegal data address\") is reported at once and not after the read timeout\nWith the log level `silly` every Modbus frame is logged with what it means and the raw bytes, for all connection types, master and slave\nUpdated `@iobroker/modbus` to 7.15.0",
         "de": "Der gewählte Tab in den Einstellungen ist wieder sichtbar im Modern Light-Design von admin\nEin Gerät, das nicht antwortet, wird angezeigt (@iobroker /modbus issue #45): Jede Antwort zählt, auch eine Ausnahme, aber kein Timeout oder 0x0A/0X0B eines Gateways mit ausgeschaltetem Gerät. Bei mehreren Geräte-IDs erhält jedes Gerät den Status `info.devices. <id>.verbunden`. `info.connection` ist nur dann `false`, wenn kein Gerät im Abfragezyklus geantwortet hat, auch für ein Gerät aus. Eine Warnung, wenn ein Gerät nicht mehr reagiert, eine Info\nRTU (seriell und RTU über TCP): Eine Geräteausnahme (z. B. „Illegal data address“) wird sofort gemeldet und nicht nach dem Lese-Timeout\nBeim Log-Level `silly` wird jeder Modbus-Frame mit seiner Bedeutung und den Rohbytes geloggt, für Master und Slave\n@iobroker /modbus `auf 7.15.0 aktualisiert",
