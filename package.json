@@ -1,6 +1,6 @@
 {
   "name": "iobroker.modbus",
-  "version": "9.8.1-perdevice.1",
+  "version": "9.8.1-perdevice.3",
   "description": "Connect devices oder Modbus protocol to ioBroker",
   "author": {
     "name": "bluefox",

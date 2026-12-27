@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "modbus",
-    "version": "9.8.1-perdevice.1",
+    "version": "9.8.1-perdevice.3",
     "news": {
+      "9.8.1-perdevice.3": {
+        "en": "Test release of a fork: the table of the serial settings per device was reworked",
+        "de": "Testversion eines Forks: Die Tabelle der seriellen Einstellungen pro Gerät wurde überarbeitet"
+      },
       "9.8.1-perdevice.1": {
         "en": "Test release of a fork: a device on the serial bus that does not answer no longer blocks the others",
         "de": "Testversion eines Forks: Ein Gerät am seriellen Bus, das nicht antwortet, blockiert die anderen nicht mehr"
