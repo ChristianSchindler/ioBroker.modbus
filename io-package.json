@@ -1,8 +1,12 @@
 {
   "common": {
     "name": "modbus",
-    "version": "9.8.1-perdevice.0",
+    "version": "9.8.1-perdevice.1",
     "news": {
+      "9.8.1-perdevice.1": {
+        "en": "Test release of a fork: a device on the serial bus that does not answer no longer blocks the others",
+        "de": "Testversion eines Forks: Ein Gerät am seriellen Bus, das nicht antwortet, blockiert die anderen nicht mehr"
+      },
       "9.8.1-perdevice.0": {
         "en": "Test release of a fork: serial devices with different baud rate, parity, data bits or stop bits on one RS485 bus",
         "de": "Testversion eines Forks: serielle Geräte mit unterschiedlicher Baudrate, Parität, Daten- oder Stoppbits an einem RS485-Bus"
